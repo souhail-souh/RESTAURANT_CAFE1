@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+</head>
+
+<body  style="background-image:url(image/backlogin1.jpeg);background-size: cover; background-repeat: no-repeat;">
+    
+        <center>
+            <table  border="0" width="45%" cellspacing="50" cellpadding="20" style="background-color: white; border-radius: 10%;"
+                >
+                <tr>
+                    <td>
+
+                        <table cellspacing="50" cellpadding="50">
+                            <tr>
+                                <td>
+                                    <font size="5"><b>Welcom to </b></font><br>
+                                    <font size="3">Remplissez le formulaire suivant pour créer votre compte
+                                        personnel et profiter de tous les services numériques.</font>
+                                </td>
+                            </tr>
+                        </table>
+                        <hr><br>
+                        <form action="submit" method="post">
+                            <section id="acc">
+                                <fieldset>
+                                    <legend>
+                                        <font size="3" color="blue"><b>1.L'nformation de L'inscription</b></font>
+                                    </legend>
+                                    <label for="nm">Nom et Prénom
+                                        :</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                    <input type="text" id="nm" name="nom" required><br><br>
+
+                                    <label for="cin">N° CIN
+                                        :</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                    <input type="text" id="cin" name="cin" placeholder="AB123456" required
+                                        pattern="[A-Z]{1,2}[0-9]{5,6}"><br><br>
+
+                                    <label for="tel">Téléphone
+                                        :</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                    <input type="tel" id="tel" name="telephon" placeholder="0612345678"
+                                        pattern="0[67][0-9]{8}" required><br><br>
+
+                                    <label for="em">Email
+                                        :</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                    <input type="email" id="em" name="email" placeholder="exemple@e-mail.com"
+                                        required><br><br>
+
+                                    <label for="dt">Date de Naissance
+                                        :</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                    <input type="date" id="dt" name="date" min="1996-01-01" max="2010-12-31"
+                                        required><br><br>
+
+                                </fieldset>
+                            </section><br>
+
+
+
+                            <center>
+                               <a href="places.html" target="_blank" rel="noopener noreferrer"> <input type="button" value="Log in"
+                                    style="background:linear-gradient(#fff, #5ec2f1)"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="reset" value="Anuller" style="background:linear-gradient(#fff, #69c7f3)">
+                            </center>
+                        </form>
+
+                    </td>
+                </tr>
+            </table>
+        </center>
+    
+</body>
+
+</html>
